@@ -1,0 +1,13 @@
+2025/11/14-19:58:56.949 afc Recovering log #6
+2025/11/14-19:58:56.955 afc Delete type=0 #6
+2025/11/14-19:58:56.955 afc Delete type=3 #4
+2025/11/14-22:15:53.157 45cc Level-0 table #10: started
+2025/11/14-22:15:53.157 45cc Level-0 table #10: 0 bytes OK
+2025/11/14-22:15:53.159 45cc Delete type=0 #8
+2025/11/14-22:15:53.178 45cc Manual compaction at level-0 from '!folders!0x0IRrB5s6TJDINT' @ 72057594037927935 : 1 .. '!items.effects!IpADggj2cfrbk1RA.B5eBWAm9WZSen0Mp' @ 0 : 0; will stop at '!items.effects!IpADggj2cfrbk1RA.B5eBWAm9WZSen0Mp' @ 2 : 1
+2025/11/14-22:15:53.178 45cc Compacting 1@0 + 0@1 files
+2025/11/14-22:15:53.189 45cc Generated table #11@0: 3 keys, 1967 bytes
+2025/11/14-22:15:53.189 45cc Compacted 1@0 + 0@1 files => 1967 bytes
+2025/11/14-22:15:53.190 45cc compacted to: files[ 0 1 0 0 0 0 0 ]
+2025/11/14-22:15:53.191 45cc Delete type=2 #5
+2025/11/14-22:15:53.199 45cc Manual compaction at level-0 from '!items.effects!IpADggj2cfrbk1RA.B5eBWAm9WZSen0Mp' @ 2 : 1 .. '!items.effects!IpADggj2cfrbk1RA.B5eBWAm9WZSen0Mp' @ 0 : 0; will stop at (end)

@@ -1,0 +1,41 @@
+{
+    "id": "projectfu-playtest-content-pack",
+    "title": "ProjectFU Playtest Content Pack",
+    "description": "Contains compendium data of playtest materials for Fabula Ultima.",
+    "version": "0.1.0",
+    "authors": [
+        {
+            "name": "Flamy"
+        }
+    ],
+    "compatibility": {
+        "minimum": "11",
+        "verified": "13"
+    },
+    "packs": [
+        {
+            "label": "Skills, Revised",
+            "type": "Item",
+            "name": "skills-revised",
+            "path": "./packs/skills-revised",
+            "system": "projectfu",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OWNER"
+			}
+        },
+        {
+            "label": "Skills, Heroic",
+            "type": "Item",
+            "name": "skills-heroic",
+            "path": "./packs/skills-heroic",
+            "system": "projectfu",
+			"ownership": {
+				"PLAYER": "OBSERVER",
+				"ASSISTANT": "OWNER"
+			}
+        }
+    ],
+    "manifest": "https://gitlab.com/encounterlibrary/my-content-module/-/raw/main/module.json",
+    "download": "https://gitlab.com/encounterlibrary/my-content-module/-/raw/main/my-content-module.zip"
+  }
