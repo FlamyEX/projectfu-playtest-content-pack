@@ -36,6 +36,6 @@
 			}
         }
     ],
-    "manifest": "https://gitlab.com/encounterlibrary/my-content-module/-/raw/main/module.json",
+    "manifest": "https://github.com/FlamyEX/projectfu-playtest-content-pack/blob/main/projectfu-playtest-content-pack/module.json",
     "download": "https://gitlab.com/encounterlibrary/my-content-module/-/raw/main/my-content-module.zip"
   }
